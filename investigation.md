@@ -58,3 +58,7 @@ The available evidence is consistent with possible brute force behavior, but add
 **Classification:** Suspicious authentication activity  
 **Investigation status:** Further investigation required  
 **Data type:** Educational dataset
+
+## Disclaimer
+
+This investigation uses simulated authentication logs created for educational and cybersecurity portfolio purposes. The activity does not represent a real-world security incident, actual organization, or actual user account.
