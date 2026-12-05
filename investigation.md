@@ -2,7 +2,7 @@
 
 ## 1. Investigation Summary
 
-This investigation analyzes 27 simulated authentication events to identify suspicious login activity and potential brute-force behavior.
+This investigation analyzes 27 authentication events to identify suspicious login activity and potential brute-force behavior.
 
 The primary investigation target is the account `j.smith`, which experienced repeated failed authentication attempts from a single source IP address.
 
@@ -33,7 +33,7 @@ Repeated authentication failures followed by a successful login may indicate a b
 
 The repeated activity from the same source IP and account is suspicious.
 
-However, the available evidence does not establish whether the activity was malicious, whether credentials were compromised, or who controlled the source IP.
+However, the available evidence doesn't establish whether the activity was malicious, whether credentials were compromised, or who controlled the source IP.
 
 ## 5. Additional Observations
 
@@ -53,8 +53,8 @@ However, the available evidence does not establish whether the activity was mali
 
 The activity associated with `j.smith` represents a suspicious authentication pattern requiring further investigation.
 
-The available simulated evidence is consistent with possible brute-force behavior, but additional telemetry is required to confirm malicious activity.
+The available evidence is consistent with possible brute force behavior, but additional telemetry is required to confirm malicious activity.
 
 **Classification:** Suspicious authentication activity  
 **Investigation status:** Further investigation required  
-**Data type:** Simulated educational dataset
+**Data type:** Educational dataset
